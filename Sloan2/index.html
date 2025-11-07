@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Sloan</title>
+    <link
+      rel="shortcut icon"
+      href="media/sloan_favicon.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css"
+    />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="main">
+      <header>
+        <nav>
+          <div class="contenedor" id="contenedor">
+            <div class="sloan-logo">
+              <a href="./"
+                ><img src="./media/sloan_amarillo.PNG" alt="logo"
+              /></a>
+            </div>
+
+            <div class="logo">
+              <a href="./"
+                ><img
+                  src="./media/sloan_favicon.png"
+                  alt="logo"
+                  width="150"
+                  height="150"
+              /></a>
+            </div>
+
+            <!-- Menú escritorio -->
+            <div class="menu">
+              <a href="./#products/">PRODUCTOS</a>
+              <a href="./#about/">ABOUT</a>
+              <a href="./#blog/">BLOG</a>
+            </div>
+
+            <!-- Botón hamburguesa -->
+            <button id="abrir" class="abrir-menu" aria-label="Abrir menú">
+              <i class="bi bi-list"></i>
+            </button>
+          </div>
+
+          <!-- Menú móvil -->
+          <div class="controlador" id="controlador">
+            <button class="cerrar-menu" id="cerrar" aria-label="Cerrar menú">
+              <i class="bi bi-x"></i>
+            </button>
+            <a href="./#products/" id="btn-productos">PRODUCTOS</a>
+            <a href="./#about/" id="btn-about">ABOUT</a>
+            <a href="./#blog/" id="btn-blog">BLOG</a>
+          </div>
+        </nav>
+        <section class="hero">
+          <div class="hero-image">
+            <img
+              src="./media/banner_principal_prueba.png"
+              alt="banner principal"
+            />
+          </div>
+          <div class="texto-hero">
+            <h1>LOREM IPSUM DOLOR SIT AMET</h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <a class="btn-hero" href="#productos">COMPRAR</a>
+          </div>
+        </section>
+      </header>
+
+      <section class="rozaduras">
+        <img src="./media/banner_antirozadura.png " alt="" />
+      </section>
+
+      <section class="carrusel">
+        <div class="carrusel-contenedor">
+          <div class="carrusel-imagenes">
+            <div class="carrusel-img is-activa">
+              <img src="./media/foto1.PNG"alt="Slide 1"/>
+              <div class="texto-carrusel">
+                <h2>LOREM IPSUM DOLOR SIT AMET</h2>
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+            <div class="carrusel-img" >
+              <img src="./media/foto2.png" alt="Slide 2" />
+              <div class="texto-carrusel">
+                <h2>LOREM IPSUM DOLOR SIT</h2>
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+            <div  class="carrusel-img">
+              <img src="./media/foto3.png" alt="Slide 3" />
+              <div class="texto-carrusel">
+                <h2>LOREM IPSUM DOLOR</h2>
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+            <div class="carrusel-img" >
+              <img src="./media/foto4.png" alt="Slide 4" />
+              <div class="texto-carrusel">
+                <h2>LOREM IPSUM</h2>
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+            <div class="carrusel-flechas">
+              <button
+                class="carrusel-flecha carrusel-flecha--prev"
+                aria-label="Anterior"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M17.77 3.77L16 2L6 12l10 10l1.77-1.77L9.54 12z"
+                  />
+                </svg>
+              </button>
+              <button
+                class="carrusel-flecha carrusel-flecha--next"
+                aria-label="Siguiente"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M6.23 20.23L8 22l10-10L8 2L6.23 3.77L14.46 12z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="carrusel-botones" role="tablist">
+            <button
+              class="carrusel-btn carrusel-btn--negro"
+              aria-label="Ir al slide 1"
+              aria-controls="slide-1"
+            >
+              USO 1
+            </button>
+            <button
+              class="carrusel-btn carrusel-btn--negro"
+              aria-label="Ir al slide 2"
+              aria-controls="slide-2"
+            >
+              USO 2
+            </button>
+            <button
+              class="carrusel-btn carrusel-btn--negro"
+              aria-label="Ir al slide 3"
+              aria-controls="slide-3"
+            >
+              USO 3
+            </button>
+            <button
+              class="carrusel-btn carrusel-btn--negro"
+              aria-label="Ir al slide 4"
+              aria-controls="slide-4"
+            >
+              USO 4
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloque-columnas">
+        <div class="columna">
+          <img
+            class="img-base"
+            src="media/termoterapia_gris.png"
+            alt="Producto 1"
+          />
+          <img
+            class="img-hover"
+            src="media/termoterapia.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="vertical-texto">
+            TERMO<span style="color: white">TERAPIA</span>
+          </div>
+        </div>
+        <div class="columna">
+          <img
+            class="img-base"
+            src="media/antirozaduras_gris.png"
+            alt="Producto 1"
+          />
+          <img
+            class="img-hover"
+            src="media/antirozaduras.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="vertical-texto">
+            <span style="color: white">ANTI</span> ROZADURAS
+          </div>
+        </div>
+        <div class="columna">
+          <img
+            class="img-base"
+            src="media/kinesioterapia_gris.png"
+            alt="Producto 1"
+          />
+          <img
+            class="img-hover"
+            src="media/kinesiterapia.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="vertical-texto">
+            KINESIO<span style="color: white">TERAPIA</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="texto-inf">
+          <h1>LOREM IPSUM DOLOR SIT AMET</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
+            nonummy nibh euismod
+            <br />
+            tincidunt ut laoreet dolore magna aliquam erat volutpat.Lorem ipsum
+            dolor sit amet,
+            <br />
+            consectetuer adipiscing elit, sed diam nonummy nibh euismod.
+          </p>
+          <a class="btn-hero" href="#about">SABER MÁS</a>
+        </div>
+      </section>
+      <section class="rozaduras">
+        <img src="./media/banner_spotmedicine.PNG " alt="" />
+      </section>
+
+      <section class="bloque-cartas">
+        <div class="titulo-cartas">
+          <h1>LOREM IPSUM DOLOR</h1>
+        </div>
+        <div class="contenedor-amarillo">
+          <div class="contenido">
+            <h2>LOREM IPSUM DOLOR SIT AMET</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetuer
+              <br />
+              adipiscing elit, sed diam nonummy nibh
+              <br />
+              euismod tincidunt ut laoreet dolore magna
+              <br />
+              aliquam erat volutpat.
+            </p>
+            <a class="btn-hero" href="#about">SABER MÁS</a>
+          </div>
+          <div class="cont-imagen">
+            <img src="./media/corredora.PNG" alt="" />
+          </div>
+        </div>
+        <section>
+          <div class="columnas-infor">
+            <article class="info-card" id="amarillo">
+              <h3>LOREM IPSUM DOLOR SIT AMET</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod
+                <br />
+                tincidunt ut laoreet dolore magna aliquam erat volutpat.
+              </p>
+              <a class="btn-hero" href="#about">SABER MÁS</a>
+            </article>
+            <article class="info-card">
+              <h3>LOREM IPSUM DOLOR SIT AMET</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod
+                <br />
+                tincidunt ut laoreet dolore magna aliquam erat volutpat.
+              </p>
+              <a class="btn-hero" href="#about">SABER MÁS</a>
+            </article>
+            <article class="info-card">
+              <h3>LOREM IPSUM DOLOR SIT AMET</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod
+                <br />
+                tincidunt ut laoreet dolore magna aliquam erat volutpat.
+              </p>
+              <a class="btn-hero" href="#about">SABER MÁS</a>
+            </article>
+            <article class="info-card">
+              <h3>LOREM IPSUM DOLOR SIT AMET</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod
+                <br />
+                tincidunt ut laoreet dolore magna aliquam erat volutpat.
+              </p>
+              <a class="btn-hero" href="#about">SABER MÁS</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="banner-final">
+          <div class="final-image">
+            <img src="./media/banner_ciclista.png" alt="banner principal" />
+          </div>
+          <div class="texto-final">
+            <h1>LOREM IPSUM DOLOR SIT AMET</h1>
+            <p>
+              <span style="color: white">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy.</span
+              >
+            </p>
+            <a class="btn-hero" href="#productos">COMPRAR</a>
+          </div>
+        </section>
+        <section class="amazon">
+          <div class="cartas-amz">
+            <article class="amz-carta">
+              <h3>PRODUCTOS</h3>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+            </article>
+            <article class="amz-carta">
+              <h3>HELPFULL LINKS</h3>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+              <p>Lorem ipsum dolor sit amet</p>
+            </article>
+            <article class="enlace-amz">
+              <img src="./media/sloanAMZ.PNG" alt="" />
+              <a class="btn-hero" href="#productos">COMPRAR</a>
+            </article>
+          </div>
+        </section>
+        <footer id="footer">
+          <div class="footer-content">
+            <div class="footer-center">
+              <p class="docs">
+                <a href="legal/avisolegal.html" target="_blank">AVISO LEGAL</a>
+                |
+                <a href="legal/cookies.html" target="_blank">USO DE COOKIES</a>
+                |
+                <a href="legal/privacidad.html" target="_blank">
+                  POLÍTICA DE PRIVACIDAD
+                </a>
+              </p>
+            </div>
+            <div class="footer-right">
+              <a href="https://dft.es/" target="_blank">
+                <img src="media/puntos_footer.PNG" alt="Logo" />
+              </a>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </div>
+  </body>
+</html>

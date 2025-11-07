@@ -1,0 +1,57 @@
+@font-face {
+  font-family: Montserrat;
+  src: url(../media/Fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Montserrat;
+}
+
+body {
+  background-color: #fcf3f0;
+}
+
+/*----------------- MAIN -----------------*/
+
+body main {
+  width: 70%;
+  max-width: 1750px;
+  margin: auto;
+  margin-bottom: 150px;
+}
+
+body main h1 {
+  margin-top: 100px;
+}
+
+body main h2 {
+  margin-top: 50px;
+}
+
+body main h3 {
+  margin-top: 50px;
+}
+
+body main p {
+  margin-top: 30px;
+  text-align: justify;
+}
+
+body .documents {
+  width: 70%;
+  max-width: 1750px;
+  margin: auto;
+  margin-bottom: 150px;
+}
+
+body .documents h4 a {
+  text-decoration: none;
+  color: #232323;
+}
+
+body .documents h4 a:hover {
+  text-decoration: underline;
+}
